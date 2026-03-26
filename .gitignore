@@ -1,0 +1,27 @@
+# Data
+data/raw/*
+data/processed/*
+data/clickhouse_data/
+data/postgres_data/
+
+# Remain the 'data' folder structure but ignore all files inside
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Python cache and environment files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# MacOS folders
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Airflow logs
+logs/
